@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://quantum-dynamics-ltd.github.io/sitemap.xml
 Sitemap: https://quantum-dynamics-ltd.github.io/iubss/sitemap.xml
+Sitemap: https://quantum-dynamics-ltd.github.io/gymntrainerpro/sitemap.xml

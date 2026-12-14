@@ -79,6 +79,10 @@ The public interface and a complete worked example. The headers keep their folde
 - [File Search](https://quantum-dynamics-ltd.github.io/iubss/services/filesearch.html): searching files
 - [Media Centre](https://quantum-dynamics-ltd.github.io/iubss/services/mediacentre.html): media playback
 
+## Products built on UBS
+
+- [Gymn Multi Trainer Pro](https://quantum-dynamics-ltd.github.io/gymntrainerpro/): gym session trainer: sets, reps and weights, timed sets, Bluetooth heart rate and FTMS gym machines, spoken commands, full script control (trainerprotracker, HRDEVICES, GYMNMACHINES), and remote use through a Cloudflare Tunnel and the UBS 64-bit HTTP server
+
 ## Optional
 
 - [Quantum Dynamics Ltd home](https://quantum-dynamics-ltd.github.io/)
