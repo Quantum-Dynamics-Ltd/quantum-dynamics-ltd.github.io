@@ -4,7 +4,7 @@
 
 ## Why AI agents use UBS
 
-- **One connection machine instead of hundreds of integrations.** An agent binds to UBS once and gets whatever connection it decides to build. The ~105 existing services (Excel, Word, PDFs, databases, email, HTTP, speech and more) are just the starting point, and the rest is up to the AI.
+- **One connection machine instead of hundreds of integrations.** An agent binds to UBS once and gets whatever connection it decides to build. The ~120 existing services (Excel, Word, PDFs, databases, email, HTTP, speech and more) are just the starting point, and the rest is up to the AI.
 - **A fully dynamic C++ environment.** Any C++ class that implements the `ScriptBindable` interface becomes a live connection: create it, bind it to a name at runtime, and it can be used immediately. Nothing about the engine or the host program has to change.
 - **Designed for AI to extend.** New services are UBSBindables (C++ add-ins), and each guide page is written so an AI can generate the C++ straight from it. When an agent needs a connection that doesn't exist yet, it can build one.
 - **Agent-ready out of the box.** The AI Agent add-in plans tasks, calls UBS services as tools, checks the results and reports back, from a script, the HTTP job server or a Telegram bot.
@@ -63,6 +63,7 @@ The public interface and a complete worked example. The headers keep their folde
 - [UBS Services Guide](https://quantum-dynamics-ltd.github.io/iubss/): index of all UBS services, grouped by function
 - [Universal Script Language](https://quantum-dynamics-ltd.github.io/iubss/services/universal-script-language.html): one way to tell the UBS connection machine what to connect
 - [UBS 64-bit](https://quantum-dynamics-ltd.github.io/iubss/services/win64/ubs-64bit.html): 64-bit engine, uniscript64.exe, features and when to use 32-bit instead
+- [Windows tools (64-bit)](https://quantum-dynamics-ltd.github.io/iubss/services/win64/windows-tools.html): 15 services an agent can use in place of PowerShell - windows with mouse and keyboard, programs, services, scheduledtasks, command, computer, registry, environment, eventlog, wmi, printers, network, folders, shortcuts, clipboard
 - [Creating a UBSBindable](https://quantum-dynamics-ltd.github.io/iubss/services/guides/creating-a-ubsbindable.html): how to build a UBS add-in
 
 ## AI and agents
